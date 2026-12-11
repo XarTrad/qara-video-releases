@@ -1,0 +1,123 @@
+{
+  "updated": "2026-12-11",
+  "tutorials": [
+    {
+      "cat": "start",
+      "title": "Boshlash",
+      "items": [
+        {
+          "title": "Qara Video bilan tanishuv",
+          "url": "https://youtu.be/IHXD4zmZFD0"
+        },
+        {
+          "title": "API kalitlarini olish va kiritish",
+          "url": ""
+        },
+        {
+          "title": "Litsenziyani faollashtirish",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "quiz",
+      "title": "Quiz",
+      "items": [
+        {
+          "title": "Quiz: savollardan tayyor videogacha",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "kinetic",
+      "title": "Kinetic Motion",
+      "items": [
+        {
+          "title": "Kinetic Motion: matnli dinamik video",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "history",
+      "title": "Tarix",
+      "items": [
+        {
+          "title": "Tarix: mavzudan tayyor videogacha",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "uzbek",
+      "title": "O'zbek tarixi",
+      "items": [
+        {
+          "title": "O'zbek tarixi videosi",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "story",
+      "title": "Hikoya",
+      "items": [
+        {
+          "title": "Hikoya videosi",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "stickman",
+      "title": "Stickman Story",
+      "items": [
+        {
+          "title": "Stickman hikoya videosi",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "cartoon",
+      "title": "Multfilm hikoya",
+      "items": [
+        {
+          "title": "Multfilm hikoya videosi",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "crime",
+      "title": "Detektiv",
+      "items": [
+        {
+          "title": "Detektiv video",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "ad",
+      "title": "Reklama video",
+      "items": [
+        {
+          "title": "Reklama video: mahsulot va do'kon uchun",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "cat": "serial",
+      "title": "Serial",
+      "items": [
+        {
+          "title": "Serial: ko'p qismli hikoya",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
